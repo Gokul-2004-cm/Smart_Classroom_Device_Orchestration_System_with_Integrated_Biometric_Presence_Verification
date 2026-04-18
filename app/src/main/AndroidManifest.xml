@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false"/>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ActiveClassroom"
+        android:usesCleartextTraffic="true"
+        android:largeHeap="true">
+
+        <!-- Splash — LAUNCHER -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false"/>
+
+        <!-- STUDENT ACTIVITIES -->
+        <activity
+            android:name=".activities.student.StudentHomeActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.student.AttendanceActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.student.ProfileActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.student.CourseListActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.student.ExamDetailsActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.student.ClassLockActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.student.AttendanceMarkerActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.student.LiveAttendanceActivity"
+            android:exported="false"/>
+
+        <!-- PROFESSOR ACTIVITIES -->
+        <activity
+            android:name=".activities.professor.ProfessorHomeActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.professor.AttendanceDetailsActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.professor.ProfessorProfileActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.professor.TimetableActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.professor.ExamMarksActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.professor.ClassLockControlActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".activities.professor.AttendanceActivity"
+            android:exported="false"/>
+
+        <!-- SERVICES -->
+        <service
+            android:name=".services.FCMService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".services.ClassLockService"
+            android:foregroundServiceType="dataSync"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>

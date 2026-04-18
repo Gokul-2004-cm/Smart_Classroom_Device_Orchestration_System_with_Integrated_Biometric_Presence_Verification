@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ActiveClassroom"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#4fc3f7</item>
+        <item name="colorPrimaryVariant">#1a1a2e</item>
+        <item name="colorOnPrimary">#1a1a2e</item>
+        <item name="colorSecondary">#4fc3f7</item>
+        <item name="colorSecondaryVariant">#0288d1</item>
+        <item name="colorOnSecondary">#ffffff</item>
+        <item name="android:statusBarColor">#1a1a2e</item>
+        <item name="android:windowBackground">#1a1a2e</item>
+    </style>
+</resources>
